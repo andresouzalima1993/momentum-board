@@ -80,3 +80,7 @@ date,coin,action,side,qty,price,notional_usd,fee_usd,realized_pnl_usd,funding_us
 2026-11-30,JUP,open,short,375.0,0.24696150546392798,92.61,0.022227,0.0,0.0,-375.0,breakout_entry,0.2477,,0.00506,live_mid_book
 2026-11-30,PUMP,reduce,short,4704.0,0.0027981498126003926,13.16,0.003159,-0.749621,0.0,-31205.0,rebalance,0.002808,,0.000705,live_mid_book
 2026-11-30,ZEC,reduce,short,0.03,837.3564964614844,25.12,0.006029,-2.97399,0.0,-0.08,rebalance,845.14,,4.5e-05,live_mid_book
+2026-12-01,GRAM,increase,short,17.0,0.9720779970833334,16.53,0.003966,0.0,0.0,-158.0,rebalance,0.97132,,0.000459,live_mid_book
+2026-12-01,MON,increase,short,1168.0,0.008582248379940453,10.02,0.002406,0.0,0.0,-8574.0,rebalance,0.008608,,0.000878,live_mid_book
+2026-12-01,TRUMP,reduce,short,31.2,0.8186979830024177,25.54,0.00613,1.300505,0.0,-93.1,rebalance,0.82158,,0.001497,live_mid_book
+2026-12-01,XMR,increase,short,0.03,389.00049523687085,11.67,0.002801,0.0,0.0,-0.236,rebalance,388.41,,0.000585,live_mid_book
