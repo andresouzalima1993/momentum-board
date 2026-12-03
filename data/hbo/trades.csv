@@ -98,3 +98,6 @@ time_utc,sub,coin,action,side,qty,price,notional_usd,fee_usd,realized_pnl_usd,fu
 2026-12-03 06:02:01,n96/h120,WLD,open,short,133.5,0.232490422,31.04,0.013967,0.0,0.0,breakout_entry,0.25333042,0.018634,live_mid_book,,
 2026-12-03 06:02:01,n96/h120,AVAX,open,short,7.3,6.1394141399999995,44.82,0.020168,0.0,0.0,breakout_entry,6.52036414,0.026907,live_mid_book,,
 2026-12-03 06:02:01,n96/h120,SUI,open,short,59.8,0.631061136,37.74,0.016982,0.0,0.0,breakout_entry,0.67759364,0.022656,live_mid_book,,
+2026-12-03 10:02:01,n96/h72,kPEPE,open,short,9296.0,0.003203718,29.78,0.013402,0.0,0.0,breakout_entry,0.00350897,0.011917,live_mid_book,,
+2026-12-03 10:02:01,n96/h96,kPEPE,open,short,9290.0,0.003203718,29.76,0.013393,0.0,0.0,breakout_entry,0.00350897,0.01191,live_mid_book,,
+2026-12-03 10:02:01,n96/h120,kPEPE,open,short,9291.0,0.003203718,29.77,0.013395,0.0,0.0,breakout_entry,0.00350897,0.011911,live_mid_book,,
