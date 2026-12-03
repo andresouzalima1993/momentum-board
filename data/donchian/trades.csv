@@ -84,3 +84,9 @@ date,coin,action,side,qty,price,notional_usd,fee_usd,realized_pnl_usd,funding_us
 2026-12-01,MON,increase,short,1168.0,0.008582248379940453,10.02,0.002406,0.0,0.0,-8574.0,rebalance,0.008608,,0.000878,live_mid_book
 2026-12-01,TRUMP,reduce,short,31.2,0.8186979830024177,25.54,0.00613,1.300505,0.0,-93.1,rebalance,0.82158,,0.001497,live_mid_book
 2026-12-01,XMR,increase,short,0.03,389.00049523687085,11.67,0.002801,0.0,0.0,-0.236,rebalance,388.41,,0.000585,live_mid_book
+2026-12-02,ASTER,increase,short,28.0,0.469974492622244,13.16,0.003158,0.0,0.0,-229.0,rebalance,0.46954,,0.000294,live_mid_book
+2026-12-02,DOGE,increase,short,293.0,0.05777570020236963,16.93,0.004063,0.0,0.0,-2913.0,rebalance,0.057727,,8.8e-05,live_mid_book
+2026-12-02,JUP,increase,short,47.0,0.22810351986689725,10.72,0.002573,0.0,0.0,-422.0,rebalance,0.22809,,0.000775,live_mid_book
+2026-12-02,ONDO,increase,short,62.0,0.27644900162730984,17.14,0.004114,0.0,0.0,-506.0,rebalance,0.27608,,0.000372,live_mid_book
+2026-12-02,ZEC,increase,short,0.02,771.3120021182598,15.43,0.003702,0.0,0.0,-0.1,rebalance,770.28,,6e-05,live_mid_book
+2026-12-02,ZRO,increase,short,11.2,1.0657849978886127,11.94,0.002865,0.0,0.0,-83.1,rebalance,1.064,,0.000168,live_mid_book
