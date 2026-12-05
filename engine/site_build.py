@@ -173,8 +173,7 @@ svg.chart { height: 250px; } .panel h3 { font-size: 13px; letter-spacing: .06em;
          '<header class="top"><div class="crumb">Paper trading <span class="sep">/</span> <b>Momentum board</b></div><div class="top-right">'
          '<span class="badge badge-gray">Read-only</span><span class="badge badge-gray">Paper</span>'
          f'<span class="badge {badge[0]}">{badge[1]}</span><span class="clock">Updated {now_brt.strftime("%d %b %Y, %H:%M")} BRT</span></div></header>'
-         '<nav class="tabs-nav"><a href="index.html"' + (' class="active"' if page in ('live', 'backtest') else '') + '>Hyperliquid 50/50</a>'
-         '<a href="meme.html"' + (' class="active"' if page == 'meme' else '') + '>Meme Desk</a></nav><main class="shell">']
+         '<nav class="tabs-nav"><a href="index.html"' + (' class="active"' if page in ('live', 'backtest') else '') + '>Hyperliquid 50/50</a></nav><main class="shell">']
     H.append('<section class="intro"><h2>50/50 combo: daily trend + hourly breakout</h2><p>Two strategies share one simulated Hyperliquid account of US$ 10,000.00: '
              '<b>Donchian 55</b> (daily trend following, US$ 5,000.00 sleeve) and the <b>HBO ensemble</b> (hourly volume-spike breakout, US$ 5,000.00 sleeve). '
              'Capital is rebalanced back to 50/50 once a month. Everything is simulated from public prices: no orders are sent and no wallet or key is used.</p>'
