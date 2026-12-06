@@ -107,3 +107,4 @@ time_utc,sub,coin,action,side,qty,price,notional_usd,fee_usd,realized_pnl_usd,fu
 2026-12-04 23:00:00,n48/h72,PUMP,open,short,6472.0,0.0022081164,14.29,0.006431,0.0,0.0,breakout_entry,0.00267312,0.005719,candle_open,,
 2026-12-04 23:00:00,n48/h96,PUMP,open,short,6430.0,0.0022081164,14.2,0.006389,0.0,0.0,breakout_entry,0.00267312,0.005682,candle_open,,
 2026-12-04 23:00:00,n48/h120,PUMP,open,short,6431.0,0.0022081164,14.2,0.00639,0.0,0.0,breakout_entry,0.00267312,0.005682,candle_open,,
+2026-12-06 00:02:01,n48/h72,SOL,close,short,0.75,56.77752815,42.58,0.019162,10.344596,0.016264,time_exit,,0.012771,live_mid_book,70.57032255,2026-12-03 00:02:00
