@@ -1,7 +1,7 @@
 {
  "start_capital": 5000.0,
  "start_ms": 1795746285061,
- "last_bar": 499082,
+ "last_bar": 499083,
  "subs": [
   {
    "n": 48,
@@ -302,5 +302,5 @@
    "kPEPE": 11
   }
  },
- "last_run_ms": 1796698921196
+ "last_run_ms": 1796702520992
 }
