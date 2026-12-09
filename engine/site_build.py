@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Static dashboard for the combined 50/50 paper portfolio. Reads only the paper data files (and backtest_ref.json). Read-only."""
-import os, json, csv, html, time
+import os, sys, json, csv, html, time
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__)); BRT = ZoneInfo('America/Sao_Paulo')
@@ -177,7 +177,7 @@ svg.chart { height: 250px; } .panel h3 { font-size: 13px; letter-spacing: .06em;
     H.append('<section class="intro"><h2>50/50 combo: daily trend + hourly breakout</h2><p>Two strategies share one simulated Hyperliquid account of US$ 10,000.00: '
              '<b>Donchian 55</b> (daily trend following, US$ 5,000.00 sleeve) and the <b>HBO ensemble</b> (hourly volume-spike breakout, US$ 5,000.00 sleeve). '
              'Capital is rebalanced back to 50/50 once a month. Everything is simulated from public prices: no orders are sent and no wallet or key is used.</p>'
-             + ('<p class="section-sub" style="margin:6px 0 0"><a href="backtest.html" style="color:#6b7289;font-size:12px">Historical backtest →</a></p>' if page == 'live' else '<p class="section-sub" style="margin:6px 0 0"><a href="index.html" style="color:#6b7289;font-size:12px">← Back to the live portfolio</a></p>') + '</section>')
+             + ('<p class="section-sub" style="margin:6px 0 0"><a href="backtest.html" style="color:#2c5aa0;font-size:12px;font-weight:600">Historical backtest: key metrics, drawdown, monthly and annual returns, stress tests →</a></p>' if page == 'live' else '<p class="section-sub" style="margin:6px 0 0"><a href="index.html" style="color:#6b7289;font-size:12px">← Back to the live portfolio</a></p>') + '</section>')
     H.append(f'<div class="status-line"><span class="badge {badge[0]}">{badge[1]}</span><span>{e(status)}</span></div>')
     H.append('<div class="kpi-row">' + kpi('Equity', usd(tot), f'Start {usd(START_CAP)}') + kpi('Return since start', pct(ret), '', 'up' if ret > 0 else 'down' if ret < 0 else '')
              + kpi('Realized P&L', usd(led['realized'], True), 'Closed trades, before fees', 'up' if led['realized'] > 0 else 'down' if led['realized'] < 0 else '')
@@ -276,7 +276,18 @@ svg.chart { height: 250px; } .panel h3 { font-size: 13px; letter-spacing: .06em;
     LIVE_END = len(H)
     # ---- backtest ----
     rows_ref = {r['key']: r for r in ref.get('rows', [])}
-    if rows_ref:
+    bt_new = ''
+    if page == 'backtest':  # static sections from engine/backtest_data.json; any problem (missing/invalid file, render error) falls back to the legacy block below
+        try:
+            import importlib.util
+            spec = importlib.util.spec_from_file_location('backtest_page', os.path.join(HERE, 'backtest_page.py'))
+            bp = importlib.util.module_from_spec(spec); spec.loader.exec_module(bp)
+            bdata = bp.load(HERE)
+            if bdata: bt_new = bp.render(bdata, sys.modules[__name__])
+        except Exception as ex:
+            print(f'backtest page: falling back to the legacy block ({ex!r})'); bt_new = ''
+    if bt_new: H.append(bt_new)
+    elif rows_ref:
         H.append('<section class="panel"><h2>Backtest evidence (simulated, 1 Sep 2023 to 25 Nov 2026, US$ 10,000.00 start)</h2><p class="section-sub">'
                  'Same rules as this portfolio on historical data (Hyperliquid daily data and funding; hourly prices from a validated Binance perpetual proxy for HBO, correlation 0.998). '
                  'The first row is the earlier figure; the second is the corrected base case after the audit (no idle-cash yield, monthly rebalance); the rest are stress tests. '
@@ -287,7 +298,7 @@ svg.chart { height: 250px; } .panel h3 { font-size: 13px; letter-spacing: .06em;
             r = rows_ref.get(k)
             if not r: continue
             b = '<b>' if k == 'corrected' else ''; eb = '</b>' if k == 'corrected' else ''
-            rr.append('<tr>' + td(f"{b}{e(r['name'])}{eb}", l=True) + td(usd(r['final'])) + td(f"{r['moic']:.3f}×") + td(pct(r['irr'] * 100, dec=1)) + td(pct(r['maxdd'] * 100, sign=False, dec=1), 'neg')
+            rr.append('<tr>' + td(f"{b}{e('Corrected, no rebalance' if k == 'bh' else r['name'])}{eb}", l=True) + td(usd(r['final'])) + td(f"{r['moic']:.3f}×") + td(pct(r['irr'] * 100, dec=1)) + td(pct(r['maxdd'] * 100, sign=False, dec=1), 'neg')
                       + td(f"{r['sharpe']:.2f}") + ''.join(td(pct(r[f'y{y}'] * 100, dec=1), cls(r[f'y{y}'])) for y in (2023, 2024, 2025, 2026)) + '</tr>')
         H.append(table(['Scenario', 'Final equity', 'MOIC', 'IRR (annualized)', 'Max drawdown', 'Sharpe', '2023 (from Sep)', '2024', '2025', '2026 (to 25 Nov)'], rr))
         H.append('<p class="rule-note">MOIC = final equity ÷ invested capital. IRR is the annualized return of a single US$ 10,000.00 contribution with no withdrawals (1,182 days). Max drawdown is measured on daily closes.</p>')
