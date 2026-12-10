@@ -171,3 +171,5 @@ date,coin,action,side,qty,price,notional_usd,fee_usd,realized_pnl_usd,funding_us
 2026-12-08,ENA,reduce,short,311.0,0.10988149707071167,34.17,0.008202,-2.090813,0.0,-430.0,rebalance,0.10981,,0.000466,live_mid_book
 2026-12-08,LINK,increase,short,1.7,7.265735005159426,12.35,0.002964,0.0,0.0,-14.4,rebalance,7.2682,,2.5e-05,live_mid_book
 2026-12-08,LIT,increase,short,6.0,1.8571050169550827,11.14,0.002674,0.0,0.0,-33.0,rebalance,1.8539,,0.00027,live_mid_book
+2026-12-09,CASHCAT,close,short,706.0,0.05469895852857497,38.62,0.009268,-7.663107,0.339355,0.0,universe_exit,0.055164,,0.011973,live_mid_book
+2026-12-09,HYPE,reduce,short,0.23,64.15214999883092,14.75,0.003541,0.030051,0.0,-1.28,rebalance,64.388,,3.4e-05,live_mid_book

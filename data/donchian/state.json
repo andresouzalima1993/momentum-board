@@ -1,381 +1,371 @@
 {
  "start_date": "2026-11-26",
  "start_capital": 5000.0,
- "equity": 5840.219908009243,
+ "equity": 5772.9714116197465,
  "positions": {
   "AAVE": {
    "units": -0.7699999999999998,
    "entry": 95.66976674001128,
    "entry_date": "2026-11-26",
-   "last_price": 88.57,
-   "funding_usd": 0.100144657297492,
+   "last_price": 92.483,
+   "funding_usd": 0.07623928223569301,
    "fees_usd": 0.044491548013190774,
    "realized_usd": 10.74157176206157,
-   "stop": 99.57192857142857
+   "stop": 99.69792857142856
   },
   "ADA": {
    "units": -680.0,
    "entry": 0.14946070274835008,
    "entry_date": "2026-11-26",
-   "last_price": 0.127585,
-   "funding_usd": -0.363265096657207,
+   "last_price": 0.130405,
+   "funding_usd": -0.405758145179047,
    "fees_usd": 0.056065326101021724,
    "realized_usd": 14.798162546834021,
-   "stop": 0.15068499999999999
+   "stop": 0.14967142857142857
   },
   "ARB": {
    "units": -787.2,
    "entry": 0.11418662810704738,
    "entry_date": "2026-11-26",
-   "last_price": 0.10334,
-   "funding_usd": 0.09293204098953152,
+   "last_price": 0.1033,
+   "funding_usd": 0.049476107191886706,
    "fees_usd": 0.042540269305116965,
    "realized_usd": 5.22417360348122,
-   "stop": 0.13261642857142858
+   "stop": 0.1323635714285714
   },
   "ASTER": {
    "units": -145.0,
    "entry": 0.5021098942559704,
    "entry_date": "2026-11-26",
-   "last_price": 0.391765,
-   "funding_usd": 0.19431796889960798,
+   "last_price": 0.398085,
+   "funding_usd": 0.203471888502798,
    "fees_usd": 0.03500705372077519,
    "realized_usd": 11.29767306555544,
-   "stop": 0.4387064285714286
+   "stop": 0.43734357142857144
   },
   "AVAX": {
    "units": -15.360000000000003,
    "entry": 6.630614863065112,
    "entry_date": "2026-11-26",
-   "last_price": 5.6844,
-   "funding_usd": -0.1501583698898036,
+   "last_price": 5.7591,
+   "funding_usd": -0.189759103875698,
    "fees_usd": 0.049306835002035844,
    "realized_usd": 10.84551099136798,
-   "stop": 6.620971428571428
+   "stop": 6.6110500000000005
   },
   "BNB": {
    "units": -0.16599999999999998,
    "entry": 560.6675555793621,
    "entry_date": "2026-11-26",
-   "last_price": 446.84,
-   "funding_usd": 0.16627644067650493,
+   "last_price": 456.615,
+   "funding_usd": 0.17159850286577294,
    "fees_usd": 0.07048892477814331,
    "realized_usd": 26.99798854913135,
-   "stop": 526.8264285714286
+   "stop": 526.2478571428571
   },
   "BTC": {
    "units": -0.0017499999999999998,
    "entry": 61197.375634643904,
    "entry_date": "2026-11-26",
-   "last_price": 47382.5,
-   "funding_usd": 0.3857448475989049,
+   "last_price": 50165.5,
+   "funding_usd": 0.3950467401247049,
    "fees_usd": 0.08194753259586263,
    "realized_usd": 28.796070106834733,
-   "stop": 54843.42857142857
-  },
-  "CASHCAT": {
-   "units": -706.0,
-   "entry": 0.04384469887806992,
-   "entry_date": "2026-11-26",
-   "last_price": 0.045556,
-   "funding_usd": 0.3290345516869041,
-   "fees_usd": 0.01810755583244547,
-   "realized_usd": -7.225797847579341,
-   "stop": 0.06844814285714285
+   "stop": 55042.5
   },
   "CRV": {
    "units": -584.5,
    "entry": 0.17548601104070033,
    "entry_date": "2026-11-26",
-   "last_price": 0.12903,
-   "funding_usd": -0.10957953120259842,
+   "last_price": 0.13328,
+   "funding_usd": -0.11456030223709991,
    "fees_usd": 0.047945247817261685,
    "realized_usd": 16.970906331112005,
-   "stop": 0.16970857142857143
+   "stop": 0.1683585714285714
   },
   "DOGE": {
    "units": -1441.0,
    "entry": 0.05755349971333223,
    "entry_date": "2026-11-26",
-   "last_price": 0.048611,
-   "funding_usd": -0.12310508835773029,
+   "last_price": 0.049189,
+   "funding_usd": -0.1252253514665051,
    "fees_usd": 0.056435213689657523,
    "realized_usd": 17.225372536055524,
-   "stop": 0.056753142857142856
+   "stop": 0.05658964285714285
   },
   "ENA": {
    "units": -430.0,
    "entry": 0.10315862545318785,
    "entry_date": "2026-11-26",
-   "last_price": 0.10988,
-   "funding_usd": 0.17699553714068691,
+   "last_price": 0.100015,
+   "funding_usd": 0.19036161414068692,
    "fees_usd": 0.04067550617503658,
    "realized_usd": 3.206263279317387,
-   "stop": 0.11800328571428571
+   "stop": 0.11906635714285715
   },
   "ETH": {
    "units": -0.0619,
    "entry": 1700.8877620241306,
    "entry_date": "2026-11-26",
-   "last_price": 1431.35,
-   "funding_usd": 0.39869894616216,
+   "last_price": 1504.05,
+   "funding_usd": 0.39427954191439,
    "fees_usd": 0.06782423656027112,
    "realized_usd": 18.28605943427239,
-   "stop": 1669.9785714285715
+   "stop": 1680.1357142857144
   },
   "FARTCOIN": {
    "units": -897.1000000000004,
    "entry": 0.0821843134911128,
    "entry_date": "2026-11-26",
-   "last_price": 0.05889,
-   "funding_usd": 0.2212541606605369,
+   "last_price": 0.05784,
+   "funding_usd": 0.23666185316053692,
    "fees_usd": 0.04181782236956151,
    "realized_usd": 12.647484080707102,
-   "stop": 0.08079571428571428
+   "stop": 0.08014857142857142
   },
   "GRAM": {
    "units": -77.0,
    "entry": 0.9696313100194415,
    "entry_date": "2026-11-26",
-   "last_price": 0.75703,
-   "funding_usd": 0.226360909225322,
+   "last_price": 0.7819,
+   "funding_usd": 0.22736373623227302,
    "fees_usd": 0.05055835754510003,
    "realized_usd": 21.082059990063087,
-   "stop": 0.9150285714285714
+   "stop": 0.9108585714285714
   },
   "HYPE": {
-   "units": -1.5100000000000002,
+   "units": -1.2800000000000002,
    "entry": 64.28280595856238,
    "entry_date": "2026-11-26",
-   "last_price": 59.3935,
-   "funding_usd": 0.37131075967876703,
-   "fees_usd": 0.04077323585983044,
-   "realized_usd": 0.460953040896833,
-   "stop": 74.43292857142856
+   "last_price": 64.152,
+   "funding_usd": 0.39107384327946604,
+   "fees_usd": 0.044314434539765905,
+   "realized_usd": 0.49100391163506785,
+   "stop": 74.5432857142857
   },
   "INJ": {
    "units": -10.899999999999999,
    "entry": 6.323282896905595,
    "entry_date": "2026-11-26",
-   "last_price": 5.0592,
-   "funding_usd": -0.11796819092424898,
+   "last_price": 5.287,
+   "funding_usd": -0.18485447439924796,
    "fees_usd": 0.029652430690441503,
    "realized_usd": 6.075504843058434,
-   "stop": 6.5339
+   "stop": 6.487764285714285
   },
   "LINK": {
    "units": -14.4,
    "entry": 9.081357292537424,
    "entry_date": "2026-11-26",
-   "last_price": 7.26575,
-   "funding_usd": 0.2808062002455461,
+   "last_price": 7.54175,
+   "funding_usd": 0.2912692479835301,
    "fees_usd": 0.056907711296316596,
    "realized_usd": 13.008316116329652,
-   "stop": 9.041971428571427
+   "stop": 9.020992857142856
   },
   "LIT": {
    "units": -33.0,
    "entry": 2.4069328104335135,
    "entry_date": "2026-11-26",
-   "last_price": 1.85715,
-   "funding_usd": 0.12299922065112003,
+   "last_price": 1.97255,
+   "funding_usd": 0.13541468299458004,
    "fees_usd": 0.03610825246937806,
    "realized_usd": -0.038371759173568165,
-   "stop": 2.750342857142857
+   "stop": 2.742521428571429
   },
   "MON": {
    "units": -8574.0,
    "entry": 0.01000069935273392,
    "entry_date": "2026-11-26",
-   "last_price": 0.007544,
-   "funding_usd": 0.20188608567204863,
+   "last_price": 0.00743,
+   "funding_usd": 0.20154431497073122,
    "fees_usd": 0.020579039100081756,
    "realized_usd": 0.0,
-   "stop": 0.010975785714285717
+   "stop": 0.010495785714285716
   },
   "NEAR": {
    "units": -22.300000000000004,
    "entry": 3.102287120710672,
    "entry_date": "2026-11-26",
-   "last_price": 2.94005,
-   "funding_usd": 0.23185018681006403,
+   "last_price": 2.79585,
+   "funding_usd": 0.23915995928354403,
    "fees_usd": 0.03324915192722019,
    "realized_usd": -1.7272710067434567,
-   "stop": 3.797714285714286
+   "stop": 3.7758499999999997
   },
   "ONDO": {
    "units": -393.0,
    "entry": 0.29095524815865775,
    "entry_date": "2026-11-26",
-   "last_price": 0.225115,
-   "funding_usd": 0.01237090289830503,
+   "last_price": 0.23176,
+   "funding_usd": -0.010069269656117968,
    "fees_usd": 0.04115622834967575,
    "realized_usd": 8.617013819893561,
-   "stop": 0.286775
+   "stop": 0.2861
   },
   "PUMP": {
    "units": -25936.0,
    "entry": 0.0026387916908287416,
    "entry_date": "2026-11-26",
-   "last_price": 0.002375,
-   "funding_usd": 0.2515058536016796,
+   "last_price": 0.002506,
+   "funding_usd": 0.269810602533254,
    "fees_usd": 0.028893931054734284,
    "realized_usd": 0.6816609638781623,
-   "stop": 0.002978428571428571
+   "stop": 0.0029640714285714283
   },
   "SOL": {
    "units": -1.27,
    "entry": 71.89243396928813,
    "entry_date": "2026-11-26",
-   "last_price": 59.795,
-   "funding_usd": 0.224080894056536,
+   "last_price": 62.1775,
+   "funding_usd": 0.215267174931533,
    "fees_usd": 0.06351281250348581,
    "realized_usd": 20.776244093549725,
-   "stop": 71.75514285714286
+   "stop": 71.56914285714286
   },
   "SUI": {
    "units": -140.7,
    "entry": 0.6743930618887862,
    "entry_date": "2026-11-26",
-   "last_price": 0.59207,
-   "funding_usd": -0.17338841442800396,
+   "last_price": 0.5985,
+   "funding_usd": -0.16848289125312926,
    "fees_usd": 0.04826663544858052,
    "realized_usd": 11.120515540648885,
-   "stop": 0.6990178571428571
+   "stop": 0.6946314285714287
   },
   "TAO": {
    "units": -0.43799999999999994,
    "entry": 184.53814898990382,
    "entry_date": "2026-11-26",
-   "last_price": 149.425,
-   "funding_usd": 0.020501749011599034,
+   "last_price": 149.91,
+   "funding_usd": 0.03727115205181703,
    "fees_usd": 0.049155723781860915,
    "realized_usd": 15.892110434171201,
-   "stop": 185.46285714285716
+   "stop": 184.0057142857143
   },
   "TRUMP": {
    "units": -73.1,
    "entry": 0.860380834998498,
    "entry_date": "2026-11-26",
-   "last_price": 0.73999,
-   "funding_usd": -1.3563174385541297,
+   "last_price": 0.76509,
+   "funding_usd": -1.4044920973055535,
    "fees_usd": 0.035435278717777526,
    "realized_usd": 3.349841884830068,
-   "stop": 1.0345985714285715
+   "stop": 1.0253735714285714
   },
   "UNI": {
    "units": -16.000000000000004,
    "entry": 4.834594322585883,
    "entry_date": "2026-11-26",
-   "last_price": 3.84475,
-   "funding_usd": 0.06815220797570301,
+   "last_price": 3.93075,
+   "funding_usd": 0.07699331028130302,
    "fees_usd": 0.03080710633806431,
    "realized_usd": 6.038779092619645,
-   "stop": 4.9392499999999995
+   "stop": 4.903678571428571
   },
   "WLD": {
    "units": -317.7,
    "entry": 0.24561898710618202,
    "entry_date": "2026-11-26",
-   "last_price": 0.20542,
-   "funding_usd": -0.6466649789089963,
+   "last_price": 0.20944,
+   "funding_usd": -0.7105464708107113,
    "fees_usd": 0.040195280180530236,
    "realized_usd": 11.698717008417148,
-   "stop": 0.2471471428571429
+   "stop": 0.24545214285714287
   },
   "XMR": {
    "units": -0.14300000000000002,
    "entry": 447.92521523758586,
    "entry_date": "2026-11-26",
-   "last_price": 346.65,
-   "funding_usd": -0.3222877167373069,
+   "last_price": 356.245,
+   "funding_usd": -0.30725755873730687,
    "fees_usd": 0.03673319867808763,
    "realized_usd": 19.3962133744388,
-   "stop": 405.4078571428571
+   "stop": 404.1821428571428
   },
   "XPL": {
    "units": -1716.0,
    "entry": 0.04746123222389734,
    "entry_date": "2026-11-26",
-   "last_price": 0.024583,
-   "funding_usd": 0.20416778358978474,
+   "last_price": 0.02456,
+   "funding_usd": 0.17847643068159236,
    "fees_usd": 0.03639239946040298,
    "realized_usd": 20.45943029217268,
-   "stop": 0.03801864285714286
+   "stop": 0.037297785714285714
   },
   "XRP": {
    "units": -116.0,
    "entry": 0.9580575880903144,
    "entry_date": "2026-11-26",
-   "last_price": 0.790385,
-   "funding_usd": 0.065984625667394,
+   "last_price": 0.813245,
+   "funding_usd": 0.029427431900662007,
    "fees_usd": 0.05290938258589196,
    "realized_usd": 15.226405895667531,
-   "stop": 0.909555
+   "stop": 0.9083421428571429
   },
   "ZEC": {
    "units": -0.060000000000000005,
    "entry": 744.8411996103408,
    "entry_date": "2026-11-26",
-   "last_price": 771.98,
-   "funding_usd": 0.21336798731639,
+   "last_price": 795.065,
+   "funding_usd": 0.21986797620035,
    "fees_usd": 0.03827019833738916,
    "realized_usd": -10.887981854672072,
-   "stop": 1007.3385714285714
+   "stop": 1000.7385714285715
   },
   "ZRO": {
    "units": -83.10000000000001,
    "entry": 1.1281381457220223,
    "entry_date": "2026-11-26",
-   "last_price": 0.63805,
-   "funding_usd": 0.16541233593699095,
+   "last_price": 0.69932,
+   "funding_usd": 0.17703618357384246,
    "fees_usd": 0.027307377834052893,
    "realized_usd": -0.00628321282189468,
-   "stop": 0.9829292857142857
+   "stop": 0.9811807142857143
   },
   "kPEPE": {
    "units": -15497.0,
    "entry": 0.003558606736203383,
    "entry_date": "2026-11-26",
-   "last_price": 0.003704,
-   "funding_usd": -0.7980135177011916,
+   "last_price": 0.003661,
+   "funding_usd": -0.8380808567177973,
    "fees_usd": 0.042794164100590844,
    "realized_usd": 7.909314812991694,
-   "stop": 0.0038615714285714286
+   "stop": 0.003839714285714286
   },
   "WLFI": {
    "units": -3429.0,
    "entry": 0.01485428804752948,
    "entry_date": "2026-11-28",
-   "last_price": 0.007341,
-   "funding_usd": -1.982361953353056,
+   "last_price": 0.00771,
+   "funding_usd": -2.0210753932148453,
    "fees_usd": 0.012224484891594863,
    "realized_usd": 0.0,
-   "stop": 0.01880957142857143
+   "stop": 0.0182505
   },
   "JUP": {
    "units": -275.0,
    "entry": 0.1835645325989392,
    "entry_date": "2026-12-04",
-   "last_price": 0.198355,
-   "funding_usd": 0.0029785940863900056,
+   "last_price": 0.204035,
+   "funding_usd": 0.012411773937815004,
    "fees_usd": 0.01846564165474334,
    "realized_usd": -1.8622797284644377,
-   "stop": 0.2614835714285714
+   "stop": 0.2603392857142857
   },
   "LTC": {
    "units": -2.18,
    "entry": 33.1115503532662,
    "entry_date": "2026-12-04",
-   "last_price": 34.9185,
-   "funding_usd": 0.043921510551158005,
+   "last_price": 35.821,
+   "funding_usd": 0.061782560712184006,
    "fees_usd": 0.023832652766293587,
    "realized_usd": -0.6302998068233109,
-   "stop": 40.469857142857144
+   "stop": 40.26242857142857
   }
  },
- "last_processed": "2026-12-08",
- "last_exec_ts": 1796774586183,
+ "last_processed": "2026-12-09",
+ "last_exec_ts": 1796860993070,
  "config": {
   "start_capital": 5000.0,
   "univ": 40,
@@ -398,112 +388,75 @@
  },
  "created_utc": "2026-11-27T02:28:39.397355+00:00",
  "ledger": {
-  "realized": 320.997526410355,
-  "funding": -1.6175664189456036,
-  "fees": 1.9151490266527111,
+  "realized": 313.3644699678367,
+  "funding": -1.9070141973246673,
+  "fees": 1.9279584168657282,
   "cash_yield": 0.0,
-  "slippage": 0.294936545160895
+  "slippage": 0.30694376606593277
  },
  "last_day": {
   "eq": {
-   "date": "2026-12-08",
-   "exec_time_utc": "2026-12-09 00:03:06",
-   "equity_usd": 5840.2199,
-   "return_since_start_pct": 16.8044,
-   "price_pnl_usd": -8.9267,
-   "funding_usd": -0.1947,
-   "fees_usd": 0.0163,
-   "slippage_usd": 0.0009,
+   "date": "2026-12-09",
+   "exec_time_utc": "2026-12-10 00:03:13",
+   "equity_usd": 5772.9714,
+   "return_since_start_pct": 15.4594,
+   "price_pnl_usd": -66.9342,
+   "funding_usd": -0.2894,
+   "fees_usd": 0.0128,
+   "slippage_usd": 0.012,
    "cash_yield_usd": 0.0,
-   "gross_exposure": 0.4203,
-   "margin_used_usd": 286.23,
-   "maint_margin_usd": 143.11,
-   "n_positions": 37,
-   "n_trades": 4,
-   "equity_ex_yield_usd": 5840.2199
+   "gross_exposure": 0.4276,
+   "margin_used_usd": 280.76,
+   "maint_margin_usd": 140.38,
+   "n_positions": 36,
+   "n_trades": 2,
+   "equity_ex_yield_usd": 5772.9714
   },
   "trades": [
    {
-    "date": "2026-12-08",
-    "coin": "ARB",
-    "action": "increase",
+    "date": "2026-12-09",
+    "coin": "CASHCAT",
+    "action": "close",
     "side": "short",
-    "qty": 99.9,
-    "price": 0.10333850007257246,
-    "notional_usd": 10.32,
-    "fee_usd": 0.002478,
-    "realized_pnl_usd": 0.0,
-    "funding_usd": 0.0,
-    "position_after": -787.2,
-    "reason": "rebalance",
-    "signal_close": 0.1035,
+    "qty": 706.0,
+    "price": 0.05469895852857497,
+    "notional_usd": 38.62,
+    "fee_usd": 0.009268,
+    "realized_pnl_usd": -7.663107,
+    "funding_usd": 0.339355,
+    "position_after": 0.0,
+    "reason": "universe_exit",
+    "signal_close": 0.055164,
     "stop_level": "",
-    "slippage_usd": 0.00015,
+    "slippage_usd": 0.011973,
     "fill_source": "live_mid_book"
    },
    {
-    "date": "2026-12-08",
-    "coin": "ENA",
+    "date": "2026-12-09",
+    "coin": "HYPE",
     "action": "reduce",
     "side": "short",
-    "qty": 311.0,
-    "price": 0.10988149707071167,
-    "notional_usd": 34.17,
-    "fee_usd": 0.008202,
-    "realized_pnl_usd": -2.090813,
+    "qty": 0.23,
+    "price": 64.15214999883092,
+    "notional_usd": 14.75,
+    "fee_usd": 0.003541,
+    "realized_pnl_usd": 0.030051,
     "funding_usd": 0.0,
-    "position_after": -430.0,
+    "position_after": -1.28,
     "reason": "rebalance",
-    "signal_close": 0.10981,
+    "signal_close": 64.388,
     "stop_level": "",
-    "slippage_usd": 0.000466,
-    "fill_source": "live_mid_book"
-   },
-   {
-    "date": "2026-12-08",
-    "coin": "LINK",
-    "action": "increase",
-    "side": "short",
-    "qty": 1.7,
-    "price": 7.265735005159426,
-    "notional_usd": 12.35,
-    "fee_usd": 0.002964,
-    "realized_pnl_usd": 0.0,
-    "funding_usd": 0.0,
-    "position_after": -14.4,
-    "reason": "rebalance",
-    "signal_close": 7.2682,
-    "stop_level": "",
-    "slippage_usd": 2.5e-05,
-    "fill_source": "live_mid_book"
-   },
-   {
-    "date": "2026-12-08",
-    "coin": "LIT",
-    "action": "increase",
-    "side": "short",
-    "qty": 6.0,
-    "price": 1.8571050169550827,
-    "notional_usd": 11.14,
-    "fee_usd": 0.002674,
-    "realized_pnl_usd": 0.0,
-    "funding_usd": 0.0,
-    "position_after": -33.0,
-    "reason": "rebalance",
-    "signal_close": 1.8539,
-    "stop_level": "",
-    "slippage_usd": 0.00027,
+    "slippage_usd": 3.4e-05,
     "fill_source": "live_mid_book"
    }
   ],
   "warnings": [
-   "BNB: increase of US$ 8.49 below the US$ 10 minimum order, skipped",
-   "INJ: increase of US$ 7.59 below the US$ 10 minimum order, skipped",
-   "JUP: increase of US$ 7.93 below the US$ 10 minimum order, skipped",
-   "TAO: increase of US$ 8.67 below the US$ 10 minimum order, skipped",
-   "UNI: increase of US$ 8.07 below the US$ 10 minimum order, skipped",
-   "WLFI: increase of US$ 7.50 below the US$ 10 minimum order, skipped",
-   "XMR: reduce of US$ 6.24 below the US$ 10 minimum order, skipped"
+   "JUP: increase of US$ 6.33 below the US$ 10 minimum order, skipped",
+   "LIT: reduce of US$ 7.89 below the US$ 10 minimum order, skipped",
+   "TAO: increase of US$ 9.29 below the US$ 10 minimum order, skipped",
+   "WLFI: increase of US$ 5.85 below the US$ 10 minimum order, skipped",
+   "XMR: reduce of US$ 7.48 below the US$ 10 minimum order, skipped",
+   "ZRO: reduce of US$ 7.34 below the US$ 10 minimum order, skipped"
   ]
  }
 }
