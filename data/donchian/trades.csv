@@ -173,3 +173,13 @@ date,coin,action,side,qty,price,notional_usd,fee_usd,realized_pnl_usd,funding_us
 2026-12-08,LIT,increase,short,6.0,1.8571050169550827,11.14,0.002674,0.0,0.0,-33.0,rebalance,1.8539,,0.00027,live_mid_book
 2026-12-09,CASHCAT,close,short,706.0,0.05469895852857497,38.62,0.009268,-7.663107,0.339355,0.0,universe_exit,0.055164,,0.011973,live_mid_book
 2026-12-09,HYPE,reduce,short,0.23,64.15214999883092,14.75,0.003541,0.030051,0.0,-1.28,rebalance,64.388,,3.4e-05,live_mid_book
+2026-12-10,ADA,increase,short,93.0,0.12408049963731614,11.54,0.002769,0.0,0.0,-773.0,rebalance,0.1242,,0.000419,live_mid_book
+2026-12-10,AVAX,increase,short,1.95,5.588285004964089,10.9,0.002615,0.0,0.0,-17.31,rebalance,5.5842,,2.9e-05,live_mid_book
+2026-12-10,BNB,increase,short,0.027,440.55600214446184,11.9,0.002855,0.0,0.0,-0.193,rebalance,440.31,,0.000243,live_mid_book
+2026-12-10,DOGE,increase,short,252.0,0.046904650704765564,11.82,0.002837,0.0,0.0,-1693.0,rebalance,0.046906,,0.00034,live_mid_book
+2026-12-10,JUP,increase,short,57.0,0.19413699891791622,11.07,0.002656,0.0,0.0,-332.0,rebalance,0.19413,,0.000171,live_mid_book
+2026-12-10,NEAR,increase,short,3.9,2.616519993692661,10.2,0.002449,0.0,0.0,-26.2,rebalance,2.6174,,0.000117,live_mid_book
+2026-12-10,SUI,increase,short,19.6,0.5697584998551882,11.17,0.00268,0.0,0.0,-160.3,rebalance,0.57048,,2.9e-05,live_mid_book
+2026-12-10,TAO,increase,short,0.101,144.5935,14.6,0.003505,0.0,0.0,-0.539,rebalance,144.72,,0.000151,live_mid_book
+2026-12-10,UNI,increase,short,3.2,3.727969996780771,11.93,0.002863,0.0,0.0,-19.2,rebalance,3.7304,,9.6e-05,live_mid_book
+2026-12-10,WLFI,increase,short,1528.0,0.006744097457627119,10.3,0.002473,0.0,0.0,-4957.0,rebalance,0.006798,,0.001379,live_mid_book
