@@ -183,3 +183,7 @@ date,coin,action,side,qty,price,notional_usd,fee_usd,realized_pnl_usd,funding_us
 2026-12-10,TAO,increase,short,0.101,144.5935,14.6,0.003505,0.0,0.0,-0.539,rebalance,144.72,,0.000151,live_mid_book
 2026-12-10,UNI,increase,short,3.2,3.727969996780771,11.93,0.002863,0.0,0.0,-19.2,rebalance,3.7304,,9.6e-05,live_mid_book
 2026-12-10,WLFI,increase,short,1528.0,0.006744097457627119,10.3,0.002473,0.0,0.0,-4957.0,rebalance,0.006798,,0.001379,live_mid_book
+2026-12-11,INJ,increase,short,2.5,4.958177796193531,12.4,0.002975,0.0,0.0,-13.4,rebalance,4.9565,,5.6e-05,live_mid_book
+2026-12-11,MON,increase,short,2214.0,0.006498849988458875,14.39,0.003453,0.0,0.0,-10788.0,rebalance,0.006496,,0.000332,live_mid_book
+2026-12-11,SOL,increase,short,0.2,57.32834994503337,11.47,0.002752,0.0,0.0,-1.47,rebalance,57.302,,3e-05,live_mid_book
+2026-12-11,WLD,increase,short,55.8,0.20282699852019928,11.32,0.002716,0.0,0.0,-373.5,rebalance,0.20265,,0.000167,live_mid_book
