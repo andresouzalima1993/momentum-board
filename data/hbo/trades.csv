@@ -203,3 +203,6 @@ time_utc,sub,coin,action,side,qty,price,notional_usd,fee_usd,realized_pnl_usd,fu
 2026-12-14 17:02:01,n48/h72,DOGE,open,short,1317.0,0.0470107766,61.91,0.027861,0.0,0.0,breakout_entry,0.04927503,0.03717,live_mid_book,,
 2026-12-14 17:02:01,n48/h96,DOGE,open,short,1276.0,0.0470107766,59.99,0.026994,0.0,0.0,breakout_entry,0.04927503,0.036013,live_mid_book,,
 2026-12-14 17:02:01,n48/h120,DOGE,open,short,1275.0,0.0470107766,59.94,0.026972,0.0,0.0,breakout_entry,0.04927503,0.035985,live_mid_book,,
+2026-12-14 19:02:00,n48/h72,NEAR,open,short,14.2,2.3807973,33.81,0.015213,0.0,0.0,breakout_entry,2.5905473,0.013528,live_mid_book,,
+2026-12-14 19:02:00,n48/h96,NEAR,open,short,13.7,2.3807973,32.62,0.014678,0.0,0.0,breakout_entry,2.5905473,0.013052,live_mid_book,,
+2026-12-14 19:02:00,n48/h120,NEAR,open,short,13.7,2.3807973,32.62,0.014678,0.0,0.0,breakout_entry,2.5905473,0.013052,live_mid_book,,
