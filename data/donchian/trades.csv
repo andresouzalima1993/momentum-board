@@ -216,3 +216,11 @@ date,coin,action,side,qty,price,notional_usd,fee_usd,realized_pnl_usd,funding_us
 2026-12-14,SOL,increase,short,0.19,55.8433499758214,10.61,0.002546,0.0,0.0,-1.66,rebalance,55.856,,2.9e-05,live_mid_book
 2026-12-14,SUI,increase,short,24.6,0.5528039990230135,13.6,0.003264,0.0,0.0,-184.9,rebalance,0.55264,,0.000148,live_mid_book
 2026-12-14,TAO,increase,short,0.076,144.1685001560495,10.96,0.00263,0.0,0.0,-0.615,rebalance,144.47,,0.000114,live_mid_book
+2026-12-15,ARB,increase,short,105.5,0.09596850070301516,10.12,0.00243,0.0,0.0,-1015.6,rebalance,0.09613,,0.000158,live_mid_book
+2026-12-15,ASTER,close,short,171.0,0.3934720062534774,67.28,0.016148,15.864281,0.30879,0.0,universe_exit,0.39368,,0.002053,live_mid_book
+2026-12-15,GRAM,open,short,104.0,0.6954775311752923,72.33,0.017359,0.0,0.0,-104.0,breakout_entry,0.69763,,0.002337,live_mid_book
+2026-12-15,JUP,increase,short,74.0,0.18022199908419825,13.34,0.003201,0.0,0.0,-406.0,rebalance,0.18106,,0.000222,live_mid_book
+2026-12-15,ONDO,increase,short,76.0,0.19936400270730972,15.15,0.003636,0.0,0.0,-526.0,rebalance,0.20013,,0.000456,live_mid_book
+2026-12-15,WLD,increase,short,69.4,0.18465700113679423,12.82,0.003076,0.0,0.0,-442.9,rebalance,0.1864,,0.000208,live_mid_book
+2026-12-15,XRP,increase,short,15.0,0.7396235015195002,11.09,0.002663,0.0,0.0,-146.0,rebalance,0.74097,,2.2e-05,live_mid_book
+2026-12-15,ZRO,increase,short,20.3,0.6026100189048456,12.23,0.002936,0.0,0.0,-103.4,rebalance,0.60342,,0.000609,live_mid_book
