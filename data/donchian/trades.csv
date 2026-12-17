@@ -224,3 +224,7 @@ date,coin,action,side,qty,price,notional_usd,fee_usd,realized_pnl_usd,funding_us
 2026-12-15,WLD,increase,short,69.4,0.18465700113679423,12.82,0.003076,0.0,0.0,-442.9,rebalance,0.1864,,0.000208,live_mid_book
 2026-12-15,XRP,increase,short,15.0,0.7396235015195002,11.09,0.002663,0.0,0.0,-146.0,rebalance,0.74097,,2.2e-05,live_mid_book
 2026-12-15,ZRO,increase,short,20.3,0.6026100189048456,12.23,0.002936,0.0,0.0,-103.4,rebalance,0.60342,,0.000609,live_mid_book
+2026-12-16,FARTCOIN,reduce,short,211.8,0.063253002848552,13.4,0.003215,2.752819,0.0,-930.6,rebalance,0.06301,,0.000636,live_mid_book
+2026-12-16,LIT,reduce,short,7.0,2.3173750016182972,16.22,0.003893,0.626905,0.0,-26.0,rebalance,2.3135,,0.000525,live_mid_book
+2026-12-16,XPL,increase,short,454.0,0.02316580046599931,10.52,0.002524,0.0,0.0,-2170.0,rebalance,0.023189,,0.000545,live_mid_book
+2026-12-16,ZRO,reduce,short,15.3,0.6582004879694058,10.07,0.002417,5.61148,0.0,-88.1,rebalance,0.65785,,0.00016,live_mid_book
